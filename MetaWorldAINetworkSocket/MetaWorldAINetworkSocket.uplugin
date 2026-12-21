@@ -1,0 +1,26 @@
+{
+    "FileVersion": 3,
+    "Version": 100,
+    "VersionName": "0.1.0",
+    "FriendlyName": "Meta World AI Network Socket",
+    "Description": "Send game-state observations to an external AI service over WebSocket or TCP and write validated decisions to a Behavior Tree Blackboard.",
+    "Category": "AI",
+    "CreatedBy": "AIVFX INC.",
+    "CreatedByURL": "https://aivfx.ai",
+    "DocsURL": "https://github.com/AIVFXcom/MetaWorldAINetworkSocket",
+    "SupportURL": "https://discord.gg/Xxdv2YN3wp",
+    "EngineVersion": "5.8.0",
+    "CanContainContent": false,
+    "IsBetaVersion": true,
+    "Installed": false,
+    "Modules": [
+        {
+            "Name": "MetaWorldAINetworkSocket",
+            "Type": "Runtime",
+            "LoadingPhase": "Default",
+            "PlatformAllowList": [
+                "Win64"
+            ]
+        }
+    ]
+}

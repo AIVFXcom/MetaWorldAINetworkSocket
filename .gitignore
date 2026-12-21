@@ -1,0 +1,16 @@
+**/Binaries/
+**/Build/
+**/Intermediate/
+**/Saved/
+**/DerivedDataCache/
+**/.vs/
+**/.idea/
+**/.venv/
+**/__pycache__/
+Examples/DecisionLab/Plugins/
+*.sln
+*.suo
+*.pyc
+*.gguf
+.env
+.env.*
